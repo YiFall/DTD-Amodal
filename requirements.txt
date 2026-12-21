@@ -1,0 +1,16 @@
+torch
+torchvision
+diffusers==0.34.0
+transformers==4.45.0
+peft==0.17.1
+accelerate
+safetensors
+gradio==5.25.2
+numpy==1.26.4
+opencv-python
+omegaconf
+easydict
+onnxruntime
+sentencepiece
+tqdm
+Pillow

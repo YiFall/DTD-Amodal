@@ -1,0 +1,16 @@
+# Paths can be overridden on the command line, e.g.
+#   python app.py --base_model /path/FLUX.1-Fill-dev --ldm_ckpt /path/adapter.safetensors
+model:
+  base_model: /path/to/FLUX.1-Fill-dev
+  # Raw LoRA + 448-channel x_embedder safetensors exported during training.
+  ldm_ckpt: /path/to/model_lora.safetensors
+  # RGBA mask-decoder checkpoint (Lightning .ckpt from the decoder trainer).
+  vae_ckpt: /path/to/mask_decoder.ckpt
+  # ZIM checkpoint directory containing encoder.onnx and decoder.onnx.
+  zim_ckpt: /path/to/zim_vit_l_2092
+
+  # "sde": few-step DMD student; "ode": multi-step teacher.
+  sampler: sde
+  lora_rank: 64
+  guidance_scale: 30.0
+  num_denoising_step: 4
