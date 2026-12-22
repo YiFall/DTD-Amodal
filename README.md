@@ -1,7 +1,7 @@
 <h1 align="center">DTD-Amodal: Structure-and-Detail Dual-Teacher Distillation for Fast and High-Quality Amodal Completion</h1>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b" alt="arXiv"></a>
+  <a href="https://arxiv.org/abs/2612.34863"><img src="https://img.shields.io/badge/arXiv-2612.34863-b31b1b" alt="arXiv"></a>
   <a href="https://huggingface.co/cloudyfall/DTD-Amodal"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Models-DTD--Amodal-yellow" alt="Hugging Face Models"></a>
   <a href="#license"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey" alt="License"></a>
   <img src="https://img.shields.io/badge/Python-3.10-blue" alt="Python">
@@ -15,6 +15,8 @@ object on a transparent background.
 
 ## 🔥 News
 
+- **[2026/12]** 🎉 Our paper has been accepted by **AAAI 2027**!
+- **[2026/12]** 📄 Paper is available on [arXiv](https://arxiv.org/abs/2612.34863).
 - **[2026/12]** 🎉 Inference code and pretrained weights are released on
   [GitHub](https://github.com/YiFall/DTD-Amodal) and
   [Hugging Face](https://huggingface.co/cloudyfall/DTD-Amodal).
@@ -162,11 +164,13 @@ This code builds on [FLUX.1-Fill](https://github.com/black-forest-labs/flux),
 ## Citation
 
 ```bibtex
-@article{dtdaamodal2026,
+@inproceedings{yi2027dtdaamodal,
   title={DTD-Amodal: Structure-and-Detail Dual-Teacher Distillation for Fast and High-Quality Amodal Completion},
-  author={TODO},
-  journal={arXiv preprint},
-  year={2026}
+  author={Chengjie Yi and Xinyang Li and Zhangyu Lai and Shengchuan Zhang},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  eprint={2612.34863},
+  archivePrefix={arXiv}
 }
 ```
 
